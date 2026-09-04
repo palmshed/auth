@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/palmshed/auth/main/.github/assets/thumbnail.png" alt="auth" width="100%">
+</p>
+
 # palmshed/auth
 
 Authentication platform for Palmshed projects.
